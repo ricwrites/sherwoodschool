@@ -1,6 +1,8 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import "./App.css"
+import "./App.css";
+import sportImage from "./assets/sports.jpg";
+import medalImage from "./assets/medals.jpg";
 
 
 export function ExtraCurriculars() {
@@ -38,7 +40,7 @@ export function ExtraCurriculars() {
 <li>School transport facilities</li>
 </ul>
 <div class="ecimages">
-<img src= "./public/sports.jpg" /> <img src="./public/medals.jpg" /> 
+<img src= {sportImage} alt= "Students participating in sports activities"/> <img src= {medalImage} alt= "Students victorious after an event"/> 
 </div>
 
     </div>

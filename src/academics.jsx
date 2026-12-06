@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from "react";
+import  schoolImage from "./assets/Sherwood.jpg"
 
 export function Academics() {
 
@@ -16,7 +17,7 @@ Through the dedication, perseverance and collective efforts of the management, t
 <p>In 2026, Sherwood reached another significant milestone with the introduction of its Higher Secondary Section, offering the Arts stream. As part of our continued expansion and commitment to providing diverse academic opportunities, <b>the Science stream for Class XI will be introduced in April 2027</b>, enabling students to pursue their higher secondary education at Sherwood across two streams — Arts and Science.</p>
 <p>This expansion reflects our commitment to meeting the evolving educational needs of the region and providing students with greater opportunities to pursue their academic and professional aspirations.</p>
 
-<img id="schoolimg" src = "./public/Sherwood.jpg" />
+<img id="schoolimg" src = {schoolImage} alt ="A picture of the Sherwood School, Tura building and front entrance" />
     </div>
   );
 };
