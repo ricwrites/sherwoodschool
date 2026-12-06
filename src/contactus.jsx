@@ -43,7 +43,7 @@ ${form.message}
 <p>India</p>
 
 <h2>Get in Touch</h2>
-<h4>School Office: <a href= "tel:+919366289346"> +91-9366289346</a></h4>
+<h4 id="phonecall">School Office: <a href= "tel:+919366289346"> +91-9366289346</a></h4>
 <h4>Email: <a href="mailto:sherwoodschooltura@gmail.com">sherwoodschooltura@gmail.com</a></h4>
 
       <h2> Follow us on our social media pages! </h2>
