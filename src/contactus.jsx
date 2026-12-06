@@ -43,7 +43,7 @@ ${form.message}
 <p>India</p>
 
 <h2>Get in Touch</h2>
-<h4 id="phonecall">School Office: <a href= "https://wa.me/919366206606?text="Hello! I have a question regarding Sherwood School." target="_blank" rel="noopener noreferrer"> +91-9366206606</a></h4>
+<h4 id="phonecall">School Office: Reach us on <a href= "https://wa.me/919366206606?text="Hello! I have a question regarding Sherwood School." target="_blank" rel="noopener noreferrer"> WhatsApp at +91-9366206606</a></h4>
 <h4>Email: <a href="mailto:sherwoodschooltura@gmail.com">sherwoodschooltura@gmail.com</a></h4>
 
       <h2> Follow us on our social media pages! </h2>
