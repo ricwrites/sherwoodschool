@@ -1,0 +1,50 @@
+
+.visit-us {
+  margin-top: 60px;
+  padding: 40px 0;
+}
+
+.visit-us-content {
+  margin-bottom: 25px;
+}
+
+.visit-us-content h2 {
+  margin-bottom: 15px;
+}
+
+.visit-us-content p {
+  line-height: 1.8;
+  margin-bottom: 12px;
+}
+
+.visit-us-note {
+  font-weight: 600;
+  color: #173d65;
+}
+
+.visit-us-map {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.visit-us-map iframe {
+  display: block;
+  width: 100%;
+  min-height: 350px;
+  border: 0;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .visit-us {
+    padding: 25px 0;
+    margin-top: 35px;
+  }
+
+  .visit-us-map iframe {
+    min-height: 300px;
+  }
+}
+
