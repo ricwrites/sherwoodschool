@@ -122,7 +122,7 @@ width: 75%;
 
 #logoimg {
 background: transparent;
-obect-fit:contain;
+object-fit:contain;
 mix-blend-mode: multiply;
 width: 200px;
 height:200px;}
@@ -140,59 +140,86 @@ gap: 40px;
 
 
 
-/* Mobile-specific settings */
+
+/* =====================================
+   MOBILE: EXACT DESKTOP LAYOUT
+   ===================================== */
+
 @media screen and (max-width: 768px) {
 
+  html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100%;
+    min-height: 100%;
+    overflow-x: hidden;
+  }
+
+  #root {
+    width: 1200px !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+
+    transform: scale(var(--mobile-scale));
+    transform-origin: top left;
+  }
+
   .NavButs {
-    flex-direction: column;
-    align-items: stretch;
+    width: 1200px;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
   }
 
   .NavButs button {
-    width: 100%;
-    padding: 12px;
+    width: auto;
+    white-space: nowrap;
   }
 
   .page-content {
-    padding: 15px;
+    width: 880px;
+    margin-left: 320px;
+    padding: 40px;
   }
 
   .header {
-    flex-direction: column;
-    text-align: center;
+    flex-direction: row;
+    text-align: left;
   }
 
   .logo {
-    margin: 0;
+    width: 120px;
+    height: 120px;
   }
 
-  .calendar-grid div {
-    font-size: 10px;
-    padding: 4px 1px;
+  .calendar-grid {
+    grid-template-columns: repeat(7, 1fr);
+  }
+
+  .ecimages {
+    display: flex;
+    flex-wrap: nowrap;
+    width: 400px;
+    height: 400px;
+  }
+
+  .footer {
+    position: absolute;
+    top: 1800px;
+    margin-left: 400px;
   }
 
 }
 
-/* Very small phones */
-@media screen and (max-width: 400px) {
+/* Calculate scaling for the phone */
+:root {
+  --mobile-scale: 1;
+}
 
-  .page-content {
-    padding: 10px;
+@media screen and (max-width: 768px) {
+  :root {
+    --mobile-scale: calc(100vw / 1200);
   }
-
-  .calendar-grid {
-    gap: 1px;
-  }
-
-  .calendar-grid div {
-    font-size: 9px;
-    padding: 3px 0;
-  }
-
-  #logoimg {
-    width: 100px;
-    height: 100px;
-  }
-
 }
 
