@@ -22,7 +22,7 @@ Class / Stream Interested In: ${form.course}
     `;
 
     window.location.href =
-      `mailto:sherwoodschooltura@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      `mailto:sherwoodschooladmin@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   };
 
   return (
