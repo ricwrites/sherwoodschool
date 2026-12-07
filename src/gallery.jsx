@@ -3,15 +3,15 @@ import React from "react";
 import "./Gallery.css";
 
 // Import gallery images
-import Gallery1 from "../assets/gallery1.jpg";
-import Gallery2 from "../assets/gallery2.jpg";
-import Gallery3 from "../assets/gallery3.jpg";
-import Gallery4 from "../assets/gallery4.jpg";
-import Gallery5 from "../assets/gallery5.jpg";
-import Gallery6 from "../assets/gallery6.jpg";
-import Gallery7 from "../assets/gallery7.jpg";
-import Gallery8 from "../assets/gallery8.jpg";
-import Gallery9 from "../assets/gallery9.jpg";
+import Gallery1 from "./assets/FB_IMG_1796642538633.jpg";
+import Gallery2 from "./assets/FB_IMG_1796642543715.jpg";
+import Gallery3 from "./assets/FB_IMG_1796642555378.jpg";
+import Gallery4 from "./assets/FB_IMG_1796642655727.jpg";
+import Gallery5 from "./assets/FB_IMG_1796642682237.jpg";
+import Gallery6 from "./assets/FB_IMG_1796642695816.jpg";
+import Gallery7 from "./assets/FB_IMG_1796642748170.jpg";
+import Gallery8 from "./assets/FB_IMG_1796642753815.jpg";
+import Gallery9 from "./assets/FB_IMG_1796642791023.jpg";
 
 const Gallery = () => {
 
