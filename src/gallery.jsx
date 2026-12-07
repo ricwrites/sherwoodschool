@@ -56,4 +56,4 @@ const Gallery = () => {
   );
 };
 
-export Gallery;
+export { Gallery };
