@@ -82,9 +82,6 @@ Class / Stream Interested In: ${form.course}
           <option value="Class XI - Science">
             Class XI - Science
           </option>
-          <option value="Class XI - Commerce">
-            Class XI - Commerce
-          </option>
           <option value="Class XI - Arts">
             Class XI - Arts
           </option>
@@ -210,7 +207,6 @@ export function Admissions() {
 
       <ul>
         <li>Science</li>
-        <li>Commerce</li>
         <li>Arts (Humanities)</li>
       </ul>
 
