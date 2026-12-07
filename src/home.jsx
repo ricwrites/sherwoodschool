@@ -2,9 +2,8 @@
 import React from "react";
 import "./home.css";
 
-import DiscoverSherwood from "./DiscoverSherwood.jsx";
+import { DiscoverSherwood } from "./DiscoverSherwood";
 
-// Import homepage and gallery photographs
 import SchoolImage from "./assets/Sherwood.jpg";
 import gallery1 from "./assets/FB_IMG_1796642538633.jpg";
 import gallery2 from "./assets/FB_IMG_1796642543715.jpg";
