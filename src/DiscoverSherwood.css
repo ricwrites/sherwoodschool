@@ -1,0 +1,190 @@
+
+.discover-section {
+  width: 100%;
+  padding: 70px 20px;
+  box-sizing: border-box;
+}
+
+.discover-container {
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+.discover-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.discover-header h2 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.discover-header p {
+  font-size: 1rem;
+  opacity: 0.75;
+}
+
+.discover-content {
+  display: flex;
+  align-items: stretch;
+  gap: 45px;
+}
+
+/* Fixed image */
+
+.discover-image {
+  flex: 1;
+  min-width: 0;
+  min-height: 350px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.discover-image img {
+  width: 100%;
+  height: 100%;
+  min-height: 350px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Text area */
+
+.discover-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 25px 10px;
+}
+
+.discover-slide {
+  animation: discoverFade 0.35s ease;
+}
+
+.discover-number {
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  opacity: 0.6;
+}
+
+.discover-slide h3 {
+  font-size: 2rem;
+  margin: 20px 0;
+}
+
+.discover-slide p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+/* Navigation */
+
+.discover-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 35px;
+}
+
+.discover-dots {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.discover-dot {
+  width: 10px;
+  height: 10px;
+  border: none;
+  border-radius: 50%;
+  background: #c5c5c5;
+  cursor: pointer;
+  padding: 0;
+}
+
+.discover-dot.active {
+  background: #333;
+  transform: scale(1.3);
+}
+
+.discover-arrows {
+  display: flex;
+  gap: 12px;
+}
+
+.discover-arrows button {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid #ccc;
+  background: transparent;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.discover-arrows button:hover {
+  background: #eee;
+}
+
+/* Transition */
+
+@keyframes discoverFade {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Tablet and mobile */
+
+@media (max-width: 768px) {
+  .discover-section {
+    padding: 45px 16px;
+  }
+
+  .discover-content {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .discover-image {
+    width: 100%;
+    min-height: 250px;
+    height: 280px;
+  }
+
+  .discover-image img {
+    min-height: 250px;
+  }
+
+  .discover-text {
+    padding: 15px 5px;
+  }
+
+  .discover-slide h3 {
+    font-size: 1.7rem;
+  }
+
+  .discover-slide p {
+    font-size: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .discover-slide {
+    animation: none;
+  }
+
+  .discover-image img,
+  .discover-arrows button {
+    transition: none;
+  }
+}
