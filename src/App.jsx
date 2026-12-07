@@ -7,6 +7,7 @@ import { ExtraCurriculars } from "./extracurriculars.jsx";
 import { Admissions } from "./admissions.jsx";
 import { VisitUs } from "./visitus.jsx";
 import { ContactUs } from "./contactus.jsx";
+import { Gallery } from "./gallery.jsx";
 import "./App.css";
 
 function App() {
