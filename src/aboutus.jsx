@@ -13,9 +13,7 @@ export const AboutUs = () => {
       <p>Established in 1986 by Mr. Tyrone D’Brass and Mr. Bruce Beddoe, Sherwood School is a private, co-educational, English-medium institution situated in Tura, West Garo Hills, Meghalaya. Managed by the Sherwood School Educational Society, the school was founded with a commitment to providing quality education while instilling strong moral values, discipline and a sense of social responsibility in young minds.</p>
 <p>With four decades of dedication to education, Sherwood has grown and evolved with the changing needs of successive generations of learners, while remaining firmly rooted in its founding principles.</p>
 <p>The school welcomes students from all communities, faiths and backgrounds, fostering an environment of mutual respect, equality and inclusivity. </p>
-<h2>Our Educational Philosophy</h2>
-<p>At Sherwood, we believe that education extends far beyond textbooks, examinations and academic achievements. It is about developing character, discovering individual potential, building confidence and preparing children for life.</p>
-<p>While academic excellence remains an important priority, equal emphasis is placed on emotional, social, physical, creative and moral development. We recognise that every child is unique, with different abilities, interests and aspirations, and strive to provide opportunities for each child to discover and develop their strengths. </p>
+
 
 <p>Our motto, <b><i>“Deeds, Not Words,”</i></b> reflects our belief that true character is demonstrated through actions, integrity, commitment and responsibility.</p>
 
