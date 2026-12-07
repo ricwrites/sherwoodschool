@@ -2,7 +2,6 @@
 import React from "react";
 import "./gallery.css";
 
-// Import gallery images
 import Gallery1 from "./assets/FB_IMG_1796642538633.jpg";
 import Gallery2 from "./assets/FB_IMG_1796642543715.jpg";
 import Gallery3 from "./assets/FB_IMG_1796642555378.jpg";
