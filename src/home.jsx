@@ -30,8 +30,7 @@ const Home = () => {
             <h1>WELCOME TO SHERWOOD</h1>
 
             <p>
-              A place to learn, grow and discover.
-            </p>
+             Deeds, Not Words </p>
 
             <a href="#discover" className="home-hero-button">
               Discover Sherwood
