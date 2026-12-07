@@ -1,6 +1,6 @@
 
 import React from "react";
-import "./Gallery.css";
+import "./gallery.css";
 
 // Import gallery images
 import Gallery1 from "./assets/FB_IMG_1796642538633.jpg";
