@@ -2,7 +2,6 @@
 import React, { useState } from "react";
 import "./DiscoverSherwood.css";
 
-// Import school photograph
 import SchoolImage from "./assets/Sherwood.jpg";
 
 const slides = [
