@@ -8,6 +8,7 @@ import { Admissions } from "./admissions.jsx";
 import { VisitUs } from "./visitus.jsx";
 import { ContactUs } from "./contactus.jsx";
 import { Gallery } from "./gallery.jsx";
+import { Home } from "./home.jsx";
 import "./App.css";
 
 function App() {
@@ -31,12 +32,14 @@ function App() {
 
         {/* Routes / page content */}
         <Routes>
-          <Route path="/" element={<AboutUs />} />
+          <Route path="/" element={<Home />} />
+<Route path="/about" element={<AboutUs />} />
           <Route path="/academics" element={<Academics />} />
           <Route path="/extracurriculars" element={<ExtraCurriculars />} />
           <Route path="/admissions" element={<Admissions />} />
           <Route path="/visitus" element={<VisitUs />} />
           <Route path="/ContactUs" element={<ContactUs />} />
+<Route path="/gallery" element={<Gallery />} />
           {/* Add more routes here */}
         </Routes>
 
