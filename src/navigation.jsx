@@ -12,7 +12,7 @@ export const NavButtons = () => {
       <button onClick={() => navigate("/admissions")}>Admissions</button>
       <button onClick={() => navigate("/visitus")}>Visit Us</button>
       <button onClick={() => navigate("/contactus")}>Contact Us</button>
-<button onClick={() => navigate("/")}>Gallery</button>
+<button onClick={() => navigate("/gallery")}>Gallery</button>
     </div>
   );
 };
