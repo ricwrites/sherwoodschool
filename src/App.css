@@ -60,8 +60,8 @@ html, body, #root {
 }
 
 .logo {
-  height: 65px;
-  width: 65px;
+  height: 35px;
+  width: 35px;
   object-fit: contain;
   flex-shrink: 0;
   margin-right: 0;
@@ -81,8 +81,8 @@ html, body, #root {
   }
 
   .logo {
-    height: 48px;
-    width: 48px;
+    height: 24px;
+    width: 24px;
   }
 
   .header h1 {
