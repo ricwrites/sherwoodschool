@@ -24,11 +24,20 @@ function App() {
         {/* Watermark */}
         <img src="/Logo.jpg" alt="Watermark" className="watermark" />
 
-        {/* Header section */}
-        <div className="header">
-          <img id= "logoimg"src="/Logo.jpg" alt="Logo" className="logo" />
-          <h1>Sherwood School</h1>
-        </div>
+       
+        
+{/* Header section */}
+<div className="header">
+  <img
+    id="logoimg"
+    src="/Logo.jpg"
+    alt="Sherwood School Logo"
+    className="logo"
+  />
+
+  <h1>Sherwood School</h1>
+</div>
+
 
         {/* Routes / page content */}
         <Routes>
