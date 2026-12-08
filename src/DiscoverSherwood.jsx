@@ -4,20 +4,39 @@ import "./DiscoverSherwood.css";
 
 import SchoolImage from "./assets/Sherwood.jpg";
 
+
 const slides = [
   {
-    title: "Our Mission",
-    text: "At Sherwood, we strive to create an environment where every student is encouraged to explore, learn and reach their full potential. We believe in nurturing confident, responsible and independent individuals."
-  },
-{
-    title: "Our Values",
-    text: "We believe that education goes beyond the classroom. Integrity, respect, curiosity, compassion and a commitment to lifelong learning form the foundation of everything we do."
+    title: "Our Educational Philosophy",
+    paragraphs: [
+      "At Sherwood, we believe that education extends far beyond textbooks, examinations and academic achievements. It is about developing character, discovering individual potential, building confidence and preparing children for life.",
+      "While academic excellence remains an important priority, equal emphasis is placed on emotional, social, physical, creative and moral development. We recognise that every child is unique, with different abilities, interests and aspirations, and strive to provide opportunities for each child to discover and develop their strengths.",
+      "Our motto, “Deeds Not Words,” reflects our belief that true character is demonstrated through actions, integrity, commitment and responsibility."
+    ]
   },
   {
-    title: "Our Community",
-    text: "We believe that a strong school community is built through collaboration. Students, teachers and families work together to create a supportive environment where everyone belongs."
+    title: "Our Vision",
+    paragraphs: [
+      "To nurture confident, compassionate, independent and responsible individuals who strive for excellence, uphold strong moral values and contribute positively to society.",
+      "We aspire to create an institution where tradition and innovation go hand in hand, preparing students to face the challenges of an ever-changing world without losing sight of their values and identity."
+    ]
+  },
+  {
+    title: "Our Mission",
+    paragraphs: [
+      "To provide quality education in a safe, supportive and stimulating learning environment."
+    ],
+    points: [
+      "To encourage curiosity, critical thinking, creativity and independent learning.",
+      "To promote discipline, integrity, empathy and respect for others.",
+      "To recognise and nurture the individual talents and abilities of every student.",
+      "To provide meaningful opportunities for leadership, teamwork and personal growth.",
+      "To foster a strong partnership between the school, parents and the wider community.",
+      "To prepare students not only for examinations but also for the responsibilities and challenges of life."
+    ]
   }
 ];
+
 
 const DiscoverSherwood = () => {
   const [activeSlide, setActiveSlide] = useState(0);
@@ -63,9 +82,20 @@ const DiscoverSherwood = () => {
                 0{activeSlide + 1} / 0{slides.length}
               </span>
 
-              <h3>{slides[activeSlide].title}</h3>
+              
+<h3>{slides[activeSlide].title}</h3>
 
-              <p>{slides[activeSlide].text}</p>
+{slides[activeSlide].paragraphs?.map((paragraph, index) => (
+  <p key={index}>{paragraph}</p>
+))}
+
+{slides[activeSlide].points && (
+  <ul className="discover-points">
+    {slides[activeSlide].points.map((point, index) => (
+      <li key={index}>{point}</li>
+    ))}
+  </ul>
+)}
             </div>
 
             {/* Navigation */}
