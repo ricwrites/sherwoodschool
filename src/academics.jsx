@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import  schoolImage from "./assets/Sherwood.jpg"
+import  schoolImage from "./assets/academics.jpg"
 
 export function Academics() {
 
