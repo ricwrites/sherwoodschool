@@ -47,17 +47,47 @@ html, body, #root {
 }
 
 /* Header section */
+
 .header {
   display: flex;
   align-items: center;
+  justify-content: flex-start;
+  gap: 18px;
+  padding: 10px 5%;
   margin-bottom: 1px;
-  background-color:#fffaca;
+  background-color: #fffaca;
+  box-sizing: border-box;
 }
 
 .logo {
-  height: 120px;
-  width: 120px;
-  margin-right: 30px;
+  height: 65px;
+  width: 65px;
+  object-fit: contain;
+  flex-shrink: 0;
+  margin-right: 0;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .header {
+    padding: 8px 18px;
+    gap: 12px;
+  }
+
+  .logo {
+    height: 48px;
+    width: 48px;
+  }
+
+  .header h1 {
+    font-size: 21px;
+  }
 }
 
 /* Watermark */
@@ -189,20 +219,7 @@ gap: 40px;
   }
 
   /* 4. Fix the header and logo */
-  .header {
-    flex-direction: column; /* Stack logo and title vertically */
-    text-align: center;
-    align-items: center;
-    margin-bottom: 20px;
-  }
-
-  .logo, #logoimg {
-    width: 100px;
-    height: 100px;
-    margin-right: 0;
-    margin-bottom: 15px;
-  }
-
+ 
   /* 5. Fix the images so they don't overflow */
   #schoolimg {
     width: 100%;
