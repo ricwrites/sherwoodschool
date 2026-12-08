@@ -52,16 +52,12 @@
 /* Text area */
 
 .discover-text {
-  flex: 1;
   min-width: 0;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  padding: 25px 10px;
+  height: auto;
 }
 
 .discover-slide {
-  animation: discoverFade 0.35s ease;
+  height: auto;
 }
 
 .discover-number {
@@ -187,4 +183,21 @@
   .discover-arrows button {
     transition: none;
   }
+}
+
+
+
+.discover-points {
+  padding-left: 22px;
+  margin-top: 15px;
+}
+
+.discover-points li {
+  margin-bottom: 12px;
+  line-height: 1.7;
+}
+
+.discover-slide p {
+  line-height: 1.7;
+  margin-bottom: 18px;
 }
