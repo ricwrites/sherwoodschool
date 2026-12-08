@@ -9,9 +9,6 @@ const slides = [
     title: "Our Mission",
     text: "At Sherwood, we strive to create an environment where every student is encouraged to explore, learn and reach their full potential. We believe in nurturing confident, responsible and independent individuals."
   },
-  {title: "Our Educational Philosophy"
-text: "At Sherwood, we believe that education extends far beyond textbooks, examinations and academic achievements. It is about developing character, discovering individual potential, building confidence and preparing children for life.While academic excellence remains an important priority, equal emphasis is placed on emotional, social, physical, creative and moral development. We recognise that every child is unique, with different abilities, interests and aspirations, and strive to provide opportunities for each child to discover and develop their strengths."
-}, 
 {
     title: "Our Values",
     text: "We believe that education goes beyond the classroom. Integrity, respect, curiosity, compassion and a commitment to lifelong learning form the foundation of everything we do."
