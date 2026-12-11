@@ -30,7 +30,14 @@ const Gallery = () => {
     Gallery6,
     Gallery7,
     Gallery8,
-    Gallery9
+    Gallery9, 
+    Gallery10, 
+    Gallery11, 
+    Gallery12, 
+    Gallery13, 
+    Gallery14, 
+    Gallery15, 
+    Gallery16
   ];
 
   return (
