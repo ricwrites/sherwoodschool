@@ -11,6 +11,13 @@ import Gallery6 from "./assets/FB_IMG_1796642695816.jpg";
 import Gallery7 from "./assets/FB_IMG_1796642748170.jpg";
 import Gallery8 from "./assets/FB_IMG_1796642753815.jpg";
 import Gallery9 from "./assets/FB_IMG_1796642791023.jpg";
+import Gallery10 from "./assets/Gall10.jpg";
+import Gallery11 from "./assets/Gall11.jpg";
+import Gallery12 from "./assets/Gall12.jpg";
+import Gallery13 from "./assets/Gall13.jpg";
+import Gallery14 from "./assets/Gall14.jpg";
+import Gallery15 from "./assets/Gall15.jpg";
+import Gallery16 from "./assets/Gall16.jpg";
 
 const Gallery = () => {
 
